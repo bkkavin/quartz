@@ -3,6 +3,7 @@ title: "Personal MBA Field Guide"
 description: "Synthesized operational summaries of all 100 Personal MBA books across 27 categories."
 tags:
   - mba
+enableToc : false
 ---
 
 Complete operational summaries of **100 Personal MBA books** organized across **27 categories**. Open any book to read its full chapter-by-chapter mental models, case studies, and actionable rules on one page.
